@@ -45,8 +45,8 @@ Based in Sinj, Croatia. Six years of working with teams I mostly meet on a scree
 - **[race-results-api](https://github.com/DujoBenja/race-results-api)** is a read-only
   API over UK and Irish race results with progeny statistics per sire. Scala 3, ZIO,
   doobie and PostgreSQL, tested against a real database.
-- A race-results importer for UK and Irish horse racing, written in Rust. Private
-  for now.
+- **[racing-importer](https://github.com/DujoBenja/racing-importer)** imports UK and
+  Irish horse racing results into PostgreSQL. Written in Rust.
 
 Most of my professional work is in private repositories.
 
