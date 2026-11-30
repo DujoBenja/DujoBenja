@@ -38,6 +38,12 @@ segmentation on Google Cloud (FastAPI, TensorFlow, GDAL).
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
+**AI coding tools**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claudecode&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-000000?style=flat-square)
+![Junie](https://img.shields.io/badge/Junie-000000?style=flat-square&logo=jetbrains&logoColor=white)
+
 ### On this profile
 
 - **[race-results-api](https://github.com/DujoBenja/race-results-api)** is a read-only
