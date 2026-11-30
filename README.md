@@ -20,6 +20,9 @@ segmentation on Google Cloud (FastAPI, TensorFlow, GDAL).
 
 ### On this profile
 
+- **[race-results-api](https://github.com/DujoBenja/race-results-api)** is a read-only
+  API over UK and Irish race results with progeny statistics per sire. Scala 3, ZIO,
+  doobie and PostgreSQL, tested against a real database.
 - **[katapp](https://github.com/DujoBenja/katapp)** is a product catalogue running in
   production for a shop in Croatia. React and Supabase, with access rules and data
   integrity enforced in Postgres.
