@@ -20,7 +20,6 @@ segmentation on Google Cloud (FastAPI, TensorFlow, GDAL).
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white)
 ![ZIO](https://img.shields.io/badge/ZIO-B5121B?style=flat-square)
-![Play Framework](https://img.shields.io/badge/Play_Framework-2F7D32?style=flat-square)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
