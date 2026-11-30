@@ -57,4 +57,4 @@ Most of my professional work is in private repositories.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/dujobenja)
 
-I work B2B as a contractor, fully remote, on Central European Time.
+I work fully remote, on Central European Time.
