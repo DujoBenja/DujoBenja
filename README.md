@@ -1,16 +1,12 @@
 ## Hi, I'm Dujo
 
-Senior software engineer based in Sinj, Croatia. I build backend services and data
-pipelines that move business-critical data reliably between systems. I have 6+ years
-of experience, all of it in remote and distributed teams.
+I get systems that have never met to talk to each other, and I make sure the data
+arrives in one piece.
 
-**Now.** At Codept I work on an integration platform that connects online shops and
-marketplaces with fulfilment warehouses: Scala (ZIO, Play Framework) services and
-Apache Spark pipelines on AWS and Kubernetes, with PostgreSQL and Redis.
+- **Now:** Scala and Spark at Codept, sending online orders to the right warehouse.
+- **Before:** loan offers for a bank, and teaching computers to read satellite images.
 
-**Before.** Data pipelines on Azure Databricks and Data Factory for loan-offer
-targeting at OTP banka, and an end-to-end Python platform for satellite-image
-segmentation on Google Cloud (FastAPI, TensorFlow, GDAL).
+Based in Sinj, Croatia. Six years of working with teams I mostly meet on a screen.
 
 ### What I work with
 
