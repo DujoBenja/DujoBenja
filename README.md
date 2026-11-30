@@ -3,7 +3,7 @@
 I get systems that have never met to talk to each other, and I make sure the data
 arrives in one piece.
 
-- **Now:** Scala and Spark at Codept, sending online orders to the right warehouse.
+- **Now:** Scala and ZIO at Codept, sending online orders to the right warehouse.
 - **Before:** loan offers for a bank, and teaching computers to read satellite images.
 
 Based in Sinj, Croatia. Six years of working with teams I mostly meet on a screen.
