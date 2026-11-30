@@ -45,9 +45,6 @@ Based in Sinj, Croatia. Six years of working with teams I mostly meet on a scree
 - **[race-results-api](https://github.com/DujoBenja/race-results-api)** is a read-only
   API over UK and Irish race results with progeny statistics per sire. Scala 3, ZIO,
   doobie and PostgreSQL, tested against a real database.
-- **[katapp](https://github.com/DujoBenja/katapp)** is a product catalogue running in
-  production for a shop in Croatia. React and Supabase, with access rules and data
-  integrity enforced in Postgres.
 - A race-results importer for UK and Irish horse racing, written in Rust. Private
   for now.
 
