@@ -50,6 +50,10 @@ Based in Sinj, Croatia. Six years of working with teams I mostly meet on a scree
 
 Most of my professional work is in private repositories.
 
+### GitHub activity
+
+[![Daily GitHub contributions over the last 31 days](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DujoBenja&theme=github-compact&hide_border=true&hide_title=true)](https://github.com/DujoBenja?tab=overview#year-list-container)
+
 ### Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/dujobenja)
